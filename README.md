@@ -30,4 +30,4 @@ Computer Science student in Santiago, Chile, focused on full-stack development a
 
 ## Contact
 
-[alvarotapiacruz@gmail.com](mailto:alvarotapiacruz@gmail.com) · [LinkedIn](<URL_LINKEDIN>) · [Portfolio](https://alvarotapiacc.github.io)
+[alvarotapiacruz@gmail.com](mailto:alvarotapiacruz@gmail.com) · [LinkedIn](https://www.linkedin.com/in/alvaro-tapia-cruz-07b5a6447/) · [Portfolio](https://alvarotapiacc.github.io)
