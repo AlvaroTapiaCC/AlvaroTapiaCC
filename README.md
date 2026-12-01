@@ -6,7 +6,7 @@ Software engineering student based in Santiago, Chile, focused on full-stack dev
 
 ## About
 
-- 5th-year Computer Science Engineering student at Universidad de los Andes.
+- 4th-year Computer Science Engineering student at Universidad de los Andes.
 - Spanish (native) and English (advanced, Cambridge B2 First).
 
 ## Experience
